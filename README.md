@@ -102,8 +102,8 @@ src/
 ### Installation
 
 ```bash
-git clone <your-repository-url>
-cd vetrapay-gateway
+git clone https://github.com/RachitSrivas/Payment-Gateway-UI.git
+cd Payment-Gateway-UI
 npm install
 ```
 
@@ -169,5 +169,6 @@ Transactions are serialized under the key `vetrapay_transactions_v1`. On startup
 
 ## Deployment
 
-- **Live Demo:** `[Add deployed Vercel / Netlify URL here]`
+- **Live Demo:** https://payment-gateway-ui-bay.vercel.app
+- **Repository:** https://github.com/RachitSrivas/Payment-Gateway-UI
 - Configured with `vercel.json` for single-page routing on Vercel (and works out of the box with `npm run build` / `dist` on Netlify).
